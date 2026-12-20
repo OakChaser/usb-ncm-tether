@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# Build artifacts
+module/bin/dhcp_usb0
+module/run/
+dist/

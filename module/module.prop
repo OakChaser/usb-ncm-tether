@@ -1,0 +1,6 @@
+id=usb_ncm_tether
+name=USB NCM Tether
+version=1.0
+versionCode=1
+author=OakChaser
+description=Enable CDC-NCM USB tethering (ncm,adb) with DHCP, NAT and IP forwarding watchdog
